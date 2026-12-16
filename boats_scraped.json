@@ -186,6 +186,32 @@
     "model": "900 ST",
     "title": "Flipper 900 ST",
     "desc": "Scraped 2026-12-16 · Scanboat",
+    "year": 2024,
+    "country": "SE",
+    "countryName": "Sverige",
+    "city": null,
+    "priceOrig": 232330,
+    "priceOrigCur": "EUR",
+    "priceSEK": 2523104,
+    "hours": null,
+    "engine": "Mercury",
+    "rating": 5,
+    "vat": "incl",
+    "active": true,
+    "lastUpdated": "2026-12-16",
+    "sources": [
+      {
+        "name": "Scanboat",
+        "url": "https://www.scanboat.com/en/boat-market/boats/motorboat-flipper-900-st-17525538"
+      }
+    ],
+    "scraped": true
+  },
+  {
+    "id": 1009,
+    "model": "900 ST",
+    "title": "Flipper 900 ST",
+    "desc": "Scraped 2026-12-16 · Scanboat",
     "year": 2023,
     "country": "SE",
     "countryName": "Sverige",
@@ -208,7 +234,7 @@
     "scraped": true
   },
   {
-    "id": 1010,
+    "id": 1011,
     "model": "900 ST",
     "title": "Flipper 900 ST",
     "desc": "Scraped 2026-12-16 · Scanboat",
@@ -234,7 +260,7 @@
     "scraped": true
   },
   {
-    "id": 1011,
+    "id": 1012,
     "model": "900 ST",
     "title": "Flipper 900 ST",
     "desc": "Scraped 2026-12-16 · Scanboat",
@@ -260,7 +286,7 @@
     "scraped": true
   },
   {
-    "id": 1013,
+    "id": 1014,
     "model": "900 ST",
     "title": "Flipper 900 ST",
     "desc": "Scraped 2026-12-16 · Scanboat",
@@ -281,32 +307,6 @@
       {
         "name": "Scanboat",
         "url": "https://www.scanboat.com/en/boat-market/boats/motorboat-flipper-900-st-17531157"
-      }
-    ],
-    "scraped": true
-  },
-  {
-    "id": 1015,
-    "model": "900 ST",
-    "title": "Flipper 900 ST",
-    "desc": "Scraped 2026-12-16 · Scanboat",
-    "year": 2024,
-    "country": "SE",
-    "countryName": "Sverige",
-    "city": null,
-    "priceOrig": 232330,
-    "priceOrigCur": "EUR",
-    "priceSEK": 2523104,
-    "hours": null,
-    "engine": "Mercury",
-    "rating": 5,
-    "vat": "incl",
-    "active": true,
-    "lastUpdated": "2026-12-16",
-    "sources": [
-      {
-        "name": "Scanboat",
-        "url": "https://www.scanboat.com/en/boat-market/boats/motorboat-flipper-900-st-17525538"
       }
     ],
     "scraped": true
