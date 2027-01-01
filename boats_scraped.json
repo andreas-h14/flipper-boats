@@ -3,7 +3,7 @@
     "id": 1001,
     "model": "880 ST",
     "title": "Flipper 880 ST",
-    "desc": "Scraped 2026-12-31 · Blocket",
+    "desc": "Scraped 2027-01-01 · Blocket",
     "year": null,
     "country": "SE",
     "countryName": "Sverige",
@@ -16,7 +16,7 @@
     "rating": null,
     "vat": "incl",
     "active": true,
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "sources": [
       {
         "name": "Blocket",
@@ -29,7 +29,33 @@
     "id": 1002,
     "model": "900 ST",
     "title": "Flipper 900 ST",
-    "desc": "Scraped 2026-12-31 · Blocket",
+    "desc": "Scraped 2027-01-01 · Blocket",
+    "year": 2024,
+    "country": "SE",
+    "countryName": "Sverige",
+    "city": "Stockholm",
+    "priceOrig": 2549000,
+    "priceOrigCur": "SEK",
+    "priceSEK": 2549000,
+    "hours": null,
+    "engine": "225 hk",
+    "rating": 4,
+    "vat": "incl",
+    "active": true,
+    "lastUpdated": "2027-01-01",
+    "sources": [
+      {
+        "name": "Blocket",
+        "url": "https://www.blocket.se/mobility/item/17633206"
+      }
+    ],
+    "scraped": true
+  },
+  {
+    "id": 1003,
+    "model": "900 ST",
+    "title": "Flipper 900 ST",
+    "desc": "Scraped 2027-01-01 · Blocket",
     "year": 2019,
     "country": "SE",
     "countryName": "Sverige",
@@ -42,7 +68,7 @@
     "rating": 5,
     "vat": "incl",
     "active": true,
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "sources": [
       {
         "name": "Blocket",
@@ -52,10 +78,10 @@
     "scraped": true
   },
   {
-    "id": 1003,
+    "id": 1004,
     "model": "900 ST",
     "title": "Bild 1 av 22 Flipper 900 ST - 2024",
-    "desc": "Scraped 2026-12-31 · Blocket",
+    "desc": "Scraped 2027-01-01 · Blocket",
     "year": 2024,
     "country": "SE",
     "countryName": "Sverige",
@@ -65,10 +91,10 @@
     "priceSEK": 2699000,
     "hours": null,
     "engine": "500 hk",
-    "rating": 5,
+    "rating": 4,
     "vat": "incl",
     "active": true,
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "sources": [
       {
         "name": "Blocket",
@@ -78,10 +104,10 @@
     "scraped": true
   },
   {
-    "id": 1004,
+    "id": 1005,
     "model": "900 ST",
     "title": "Bild 1 av 15 Flipper 900 ST 2 x F250",
-    "desc": "Scraped 2026-12-31 · Blocket",
+    "desc": "Scraped 2027-01-01 · Blocket",
     "year": 2024,
     "country": "SE",
     "countryName": "Sverige",
@@ -91,10 +117,10 @@
     "priceSEK": 3099000,
     "hours": null,
     "engine": null,
-    "rating": 5,
+    "rating": 4,
     "vat": "incl",
     "active": true,
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "sources": [
       {
         "name": "Blocket",
@@ -104,10 +130,10 @@
     "scraped": true
   },
   {
-    "id": 1005,
+    "id": 1006,
     "model": "880 ST",
     "title": "Flipper 880 ST",
-    "desc": "Scraped 2026-12-31 · Scanboat",
+    "desc": "Scraped 2027-01-01 · Scanboat",
     "year": 2017,
     "country": "SE",
     "countryName": "Sverige",
@@ -120,7 +146,7 @@
     "rating": 3,
     "vat": "incl",
     "active": true,
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "sources": [
       {
         "name": "Scanboat",
@@ -130,10 +156,10 @@
     "scraped": true
   },
   {
-    "id": 1006,
+    "id": 1007,
     "model": "900 ST",
     "title": "Flipper 900 ST Only 160 Hours",
-    "desc": "Scraped 2026-12-31 · Scanboat",
+    "desc": "Scraped 2027-01-01 · Scanboat",
     "year": 2021,
     "country": "DK",
     "countryName": "Danmark",
@@ -146,7 +172,7 @@
     "rating": 3,
     "vat": "private",
     "active": true,
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "sources": [
       {
         "name": "Scanboat",
@@ -156,10 +182,10 @@
     "scraped": true
   },
   {
-    "id": 1007,
+    "id": 1008,
     "model": "900 ST",
     "title": "Flipper 900 ST",
-    "desc": "Scraped 2026-12-31 · Scanboat",
+    "desc": "Scraped 2027-01-01 · Scanboat",
     "year": 2020,
     "country": "SE",
     "countryName": "Sverige",
@@ -172,7 +198,7 @@
     "rating": 3,
     "vat": "incl",
     "active": true,
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "sources": [
       {
         "name": "Scanboat",
@@ -182,10 +208,10 @@
     "scraped": true
   },
   {
-    "id": 1008,
+    "id": 1009,
     "model": "900 ST",
     "title": "Flipper 900 ST",
-    "desc": "Scraped 2026-12-31 · Scanboat",
+    "desc": "Scraped 2027-01-01 · Scanboat",
     "year": 2021,
     "country": "SE",
     "countryName": "Sverige",
@@ -195,10 +221,10 @@
     "priceSEK": 1900500,
     "hours": null,
     "engine": "Mercury",
-    "rating": 4,
+    "rating": 3,
     "vat": "incl",
     "active": true,
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "sources": [
       {
         "name": "Scanboat",
@@ -208,10 +234,10 @@
     "scraped": true
   },
   {
-    "id": 1010,
+    "id": 1011,
     "model": "900 ST",
     "title": "Flipper 900 ST",
-    "desc": "Scraped 2026-12-31 · Scanboat",
+    "desc": "Scraped 2027-01-01 · Scanboat",
     "year": 2022,
     "country": "SE",
     "countryName": "Sverige",
@@ -224,7 +250,7 @@
     "rating": 4,
     "vat": "incl",
     "active": true,
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "sources": [
       {
         "name": "Scanboat",
@@ -234,10 +260,10 @@
     "scraped": true
   },
   {
-    "id": 1011,
+    "id": 1012,
     "model": "900 ST",
     "title": "Flipper 900 ST",
-    "desc": "Scraped 2026-12-31 · Scanboat",
+    "desc": "Scraped 2027-01-01 · Scanboat",
     "year": 2023,
     "country": "SE",
     "countryName": "Sverige",
@@ -250,37 +276,11 @@
     "rating": 4,
     "vat": "incl",
     "active": true,
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "sources": [
       {
         "name": "Scanboat",
         "url": "https://www.scanboat.com/en/boat-market/boats/motorboat-flipper-900-st-17520398"
-      }
-    ],
-    "scraped": true
-  },
-  {
-    "id": 1012,
-    "model": "900 ST",
-    "title": "Flipper 900 ST",
-    "desc": "Scraped 2026-12-31 · Scanboat",
-    "year": 2024,
-    "country": "SE",
-    "countryName": "Sverige",
-    "city": null,
-    "priceOrig": 232330,
-    "priceOrigCur": "EUR",
-    "priceSEK": 2523104,
-    "hours": null,
-    "engine": "Mercury",
-    "rating": 5,
-    "vat": "incl",
-    "active": true,
-    "lastUpdated": "2026-12-31",
-    "sources": [
-      {
-        "name": "Scanboat",
-        "url": "https://www.scanboat.com/en/boat-market/boats/motorboat-flipper-900-st-17525538"
       }
     ],
     "scraped": true
